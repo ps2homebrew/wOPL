@@ -169,7 +169,7 @@ types come with more or fewer features included.
 | Type (can be a combination) | Description                                                                              |
 | ----------------------------- | ------------------------------------------------------------------------------------------ |
 | `Release`                   | Regular wOPL release with GSM, IGS, PADEMU, VMC, PS2RD Cheat Engine & Parental Controls. |
-| `DTL_T10000`                | wOPL for TOOLs (DevKit PS2)                                                              |
+| `DTL_T10000`                | wOPL for TOOLs (DevKit PS2)                                                              ||
 |
 | `PADEMU`                    | wOPL with Pad Emulation for DS3 & DS4.                                                   |
 | `RTL`                       | wOPL with the right to left language support.                                            |
