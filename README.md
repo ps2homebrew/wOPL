@@ -21,6 +21,9 @@ Review the LICENSE file for further details.
 Double Unofficial Open PS2 Loader (wOPL) is a 100% Open source game and application loader based on [OPL](https://github.com/ps2homebrew/Open-PS2-Loader) for
 the PS2 and PS3 units. This version uses features that at the moment are not merged upstream and unique.
 
+>[!TIP]
+[RiptOPL](https://nathanneurotic.github.io/Open-PS2-Loader/) is a fork of OPL and other projects, which heavily uses LLM tools to accelerate its development.
+
 <details>
   <summary> <b> Changes in wOPL </b> </summary>
 <p>
@@ -167,7 +170,7 @@ types come with more or fewer features included.
 | ----------------------------- | ------------------------------------------------------------------------------------------ |
 | `Release`                   | Regular wOPL release with GSM, IGS, PADEMU, VMC, PS2RD Cheat Engine & Parental Controls. |
 | `DTL_T10000`                | wOPL for TOOLs (DevKit PS2)                                                              |
-| `IGS`                       | wOPL with InGame Screenshot feature.                                                     |
+|
 | `PADEMU`                    | wOPL with Pad Emulation for DS3 & DS4.                                                   |
 | `RTL`                       | wOPL with the right to left language support.                                            |
 
